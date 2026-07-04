@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta de Clima</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <h2><a href="#">CONSULTA DE CLIMA</a></h2>
+        </div>
+    </header>
+
+    <main class="conteudo-principal">
+        <div class="weather-card">
+            <h1>🔍 Consulta de Clima</h1>
+            <div class="search-container">
+                <input type="text" id="city-input" placeholder="Digite o nome da cidade..." />
+                <button id="search-btn">Buscar</button>
+            </div>
+
+            <div id="weather-result" class="hidden">
+                <h2 id="city-name"></h2>
+                <p id="local-time" class="local-time"></p>
+
+                <div class="weather-main">
+                    <img id="weather-icon" src="" alt="Ícone do tempo" />
+                    <p id="temperature"></p>
+                </div>
+                <p id="condition"></p>
+
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <span>Sensação</span>
+                        <strong id="feels-like"></strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Umidade</span>
+                        <strong id="humidity"></strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Vento</span>
+                        <strong id="wind-speed"></strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Pressão</span>
+                        <strong id="pressure"></strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Visibilidade</span>
+                        <strong id="visibility"></strong>
+                    </div>
+                    <div class="detail-item">
+                        <span>Índice UV</span>
+                        <strong id="uv-index"></strong>
+                    </div>
+                </div>
+            </div>
+
+            <div id="error-message" class="hidden">
+                <p>Cidade não encontrada. Tente novamente.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="f-item f-instituicao">
+            <img src="ifal_logo.png" alt="Logo IFAL" class="f-logo">
+            <p>Instituto Federal de Educação, Ciência e Tecnologia de Alagoas - Campus Arapiraca</p>
+        </div>
+        
+        <div class="f-item f-coluna-nomes">
+            <p class="titulo-desenvolvedores">Desenvolvido por:</p>
+            <b>João Vitor</b>
+        </div>
+        
+        <div class="f-item f-social-copyright">
+            <div class="f-icons">
+                <a href="https://www.instagram.com/aureliano.vitor?igsh=cGNtdWZnYm1sZzFr" target="_blank" title="Instagram Pessoal">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+            <p>Copyright &copy; 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
